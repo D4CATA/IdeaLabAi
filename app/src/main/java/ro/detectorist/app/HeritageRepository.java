@@ -7,7 +7,7 @@ import org.json.JSONObject;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.InputStream;
-import java.io.OutputStream;
+import java.io.FileOutputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.net.URLEncoder;
@@ -91,7 +91,7 @@ public final class HeritageRepository {
     }
 
     private void save(Result result) {
-        OutputStream out = null;
+        FileOutputStream out = null;
         try {
             JSONObject root = new JSONObject();
             root.put("lat", result.centerLat); root.put("lon", result.centerLon);
